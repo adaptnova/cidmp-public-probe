@@ -1,0 +1,8 @@
+name: cidmp-pub
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: [self-hosted, ul-54425]
+    steps:
+      - run: echo CIDMP-PUB-OK; id
